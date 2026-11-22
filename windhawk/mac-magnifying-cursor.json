@@ -1,0 +1,6 @@
+{
+  "maxScalePercent": "400",
+  "shakeThreshold": "3500",
+  "lerpSpeedUpPercent": "40",
+  "lerpSpeedDownPercent": "15"
+}

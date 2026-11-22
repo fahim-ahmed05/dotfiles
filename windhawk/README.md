@@ -1,14 +1,23 @@
 # Windhawk
 - [Alt+Tab window delayer](https://windhawk.net/mods/alt-tab-delayer) `alt-tab-delayer`
+- [Auto Theme Switcher](https://windhawk.net/mods/auto-theme-switcher) `auto-theme-switcher`
 - [Auto Time Sync On Startup](https://windhawk.net/mods/auto-time-sync-on-startup) `auto-time-sync-on-startup`
 - [Better file sizes in Explorer details](https://windhawk.net/mods/explorer-details-better-file-sizes) `explorer-details-better-file-sizes`
+- [Disable Virtual Desktop Popups](https://windhawk.net/mods/virtual-desktop-popups-disable) `virtual-desktop-popups-disable`
 - [Disable Virtual Desktop Transition Animation](https://windhawk.net/mods/disable-virtual-desktop-transition) `disable-virtual-desktop-transition`
+- [Gnome Dynamic Desktops](https://windhawk.net/mods/gnome-dynamic-desktops) `gnome-dynamic-desktops`
+- [Lock Keys Notifier](https://windhawk.net/mods/lock-keys-notifier) `lock-keys-notifier`
+- [Mac Magnifying Cursor](https://windhawk.net/mods/mac-magnifying-cursor) `mac-magnifying-cursor`
 - [Middle click to close on the taskbar](https://windhawk.net/mods/taskbar-button-click) `taskbar-button-click`
+- [Modernize Folder Picker Dialog](https://windhawk.net/mods/modernize-folder-picker-dialog) `modernize-folder-picker-dialog`
 - [MultiWM](https://windhawk.net/mods/multiwm) `multiwm`
+- [Paste Clipboard Content to Explorer](https://windhawk.net/mods/paste-clipboard-content-to-explorer) `paste-clipboard-content-to-explorer`
 - [Start button colorizer](https://windhawk.net/mods/taskbar-start-button-colorizer) `taskbar-start-button-colorizer`
+- [Taskbar Background Helper](https://windhawk.net/mods/taskbar-background-helper) `taskbar-background-helper`
 - [Taskbar Clock Customization](https://windhawk.net/mods/taskbar-clock-customization) `taskbar-clock-customization`
+- [Taskbar collapse to running apps](https://windhawk.net/mods/taskbar-collapse-to-running) `taskbar-collapse-to-running`
 - [Taskbar Desktop Indicator](https://windhawk.net/mods/taskbar-desktop-indicator) `taskbar-desktop-indicator`
 - [Taskbar Labels for Windows 11](https://windhawk.net/mods/taskbar-labels) `taskbar-labels`
+- [Task View Customizer](https://windhawk.net/mods/task-view-customizer) `task-view-customizer`
 - [Windows 11 Accent Window Border](https://windhawk.net/mods/win11-accent-border) `win11-accent-border`
 - [Windows 11 Taskbar Styler](https://windhawk.net/mods/windows-11-taskbar-styler) `windows-11-taskbar-styler`
-- [Taskbar Background Helper](https://windhawk.net/mods/taskbar-background-helper) `taskbar-background-helper`

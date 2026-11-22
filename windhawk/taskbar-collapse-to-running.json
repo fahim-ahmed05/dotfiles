@@ -1,0 +1,14 @@
+{
+  "Hotkey": "",
+  "RevealTrigger": "hover",
+  "RevealOnWinStart": "1",
+  "StartRevealed": "0",
+  "AnimationMode": "slide",
+  "AnimationDurationMs": "240",
+  "SnappinessPct": "50",
+  "RevealDelayMs": "30",
+  "RestSpeedPxPerSec": "300",
+  "ElementPaddingPx": "12",
+  "HoverGraceMs": "150",
+  "AnimationCurve": "circ"
+}

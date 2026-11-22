@@ -1,0 +1,15 @@
+{
+  "ScheduleMode": "Hotkey",
+  "CustomLight": "11:00:00",
+  "CustomDark": "15:00:00",
+  "Latitude": "0",
+  "Longitude": "0",
+  "LightWallpaperPath": "C:\\Users\\Fahim\\Pictures\\Wallpapers\\AI_Mac.png",
+  "DarkWallpaperPath": "C:\\Users\\Fahim\\Pictures\\Wallpapers\\AI_Night_Mac.png",
+  "Hotkey": "Win+Ctrl+Shift+D",
+  "ScriptPath": "",
+  "LockScreen": "1",
+  "switchMode": "Wallpaper",
+  "LightThemePath": "C:\\Windows\\Resources\\Themes\\aero.theme",
+  "DarkThemePath": "C:\\Windows\\Resources\\Themes\\dark.theme"
+}

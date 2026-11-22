@@ -1,0 +1,8 @@
+{
+  "textEncoding": "UTF-16",
+  "enableTextPaste": "1",
+  "enableImagePaste": "1",
+  "detectTextType": "1",
+  "allowScriptTypes": "0",
+  "renameAfterPaste": "1"
+}
