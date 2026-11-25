@@ -3,10 +3,9 @@ Option Explicit
 ' Starts eM Client with its window kept off the screen.
 '
 ' "cmd /c start /min" is gone: eM Client now runs as a Microsoft Store app and
-' shows its own window during startup, so the /min hint is simply ignored (or
-' applied to the leftover win32 launcher instead of the real process). The real
-' work happens in Start-EmClientHidden.ps1 next to this file, which launches the
-' app and forces its window minimized until it settles.
+' shows its own window during startup, so the /min hint is simply ignored. The
+' real work happens in Start-EmClientHidden.ps1 next to this file, which launches
+' the app and forces its window minimized until it settles.
 
 Dim fso, shell, here, helper, powershell, command
 

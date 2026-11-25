@@ -5,14 +5,9 @@
 
 .DESCRIPTION
     "start /min" only passes a hint to the process it creates, and that hint is
-    unreliable for eM Client:
-
-      * the app is installed as a Microsoft Store package now, while
-        "C:\Program Files (x86)\eM Client\MailClient.exe" is a leftover win32
-        launcher that just activates the Store app - so the window belongs to a
-        different process that never receives the hint;
-      * eM Client creates and shows its own window while starting up, which
-        overrides whatever start-up window state it was given.
+    unreliable for eM Client: the Microsoft Store app creates and shows its own
+    window while starting up, which overrides whatever start-up window state it
+    was given.
 
     Instead of asking nicely, this script launches the app and then polls its
     windows, forcing any window that is on screen back to minimized until the
@@ -43,7 +38,7 @@ param(
 
     [switch]$SkipLaunch,
 
-    [string[]]$ProcessNames = @('MailClient', 'emclient', 'eMClient'),
+    [string[]]$ProcessNames = @('MailClient'),
 
     [string]$LogPath
 )
@@ -109,13 +104,9 @@ function Resolve-EmClientLauncher {
         -ErrorAction SilentlyContinue | Select-Object -First 1
     if ($alias) { return $alias.Source }
 
-    foreach ($candidate in @(
-            (Join-Path $env:LOCALAPPDATA 'Microsoft\WindowsApps\emclient.exe'),
-            'C:\Program Files\eM Client\MailClient.exe',
-            'C:\Program Files (x86)\eM Client\MailClient.exe'
-        )) {
-        if (Test-Path -LiteralPath $candidate -PathType Leaf) { return $candidate }
-    }
+    # Fallback for sessions where the execution alias is not on PATH.
+    $aliasPath = Join-Path $env:LOCALAPPDATA 'Microsoft\WindowsApps\emclient.exe'
+    if (Test-Path -LiteralPath $aliasPath -PathType Leaf) { return $aliasPath }
     return $null
 }
 
