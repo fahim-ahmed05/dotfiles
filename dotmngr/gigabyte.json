@@ -56,11 +56,7 @@
         {
           "admin": true,
           "from": "%USERPROFILE%\\Git\\dotfiles\\browser\\firefox\\policies.json",
-          "to": "C:\\Program Files\\Mozilla Firefox\\distribution\\policies.json"
-        },
-        {
-          "from": "%USERPROFILE%\\Git\\dotfiles\\browser\\firefox\\user.js",
-          "to": "%APPDATA%\\Mozilla\\Firefox\\Profiles\\orahs41m.Personal\\user.js"
+          "to": "%USERPROFILE%\\scoop\\persist\\firefox\\distribution\\policies.json"
         },
         {
           "mode": "junction",
@@ -74,41 +70,17 @@
         }
       ]
     },
-    "floorp": {
-      "enabled": true,
-      "items": [
-        {
-          "admin": true,
-          "from": "%USERPROFILE%\\Git\\dotfiles\\browser\\firefox\\policies.json",
-          "to": "C:\\Program Files\\Ablaze Floorp\\distribution\\policies.json"
-        },
-        {
-          "from": "%USERPROFILE%\\Git\\dotfiles\\browser\\firefox\\user.js",
-          "to": "%APPDATA%\\Floorp\\Profiles\\27b2g3ph.Personal\\user.js"
-        },
-        {
-          "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\AppData\\Floorp\\Roaming",
-          "to": "%APPDATA%\\Floorp"
-        },
-        {
-          "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\AppData\\Floorp\\Local",
-          "to": "%LOCALAPPDATA%\\Floorp"
-        }
-      ]
-    },
     "flowlauncher": {
       "enabled": true,
       "mode": "junction",
       "items": [
         {
           "from": "%USERPROFILE%\\Backups\\AppData\\Flow Launcher\\Plugins",
-          "to": "%APPDATA%\\FlowLauncher\\Plugins"
+          "to": "%USERPROFILE%\\scoop\\persist\\flow-launcher\\UserData\\Plugins"
         },
         {
           "from": "%USERPROFILE%\\Backups\\AppData\\Flow Launcher\\Settings",
-          "to": "%APPDATA%\\FlowLauncher\\Settings"
+          "to": "%USERPROFILE%\\scoop\\persist\\flow-launcher\\UserData\\Settings"
         }
       ]
     },
@@ -180,18 +152,6 @@
         }
       ]
     },
-    "omniroute": {
-      "enabled": true,
-      "items": [
-        {
-          "mode": "shortcut",
-          "from": "%USERPROFILE%\\scoop\\shims\\alacritty.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\OmniRoute.lnk",
-          "arguments": "-e pwsh -noprofile -command omniroute",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\omniroute.ico"
-        }
-      ]
-    },
     "power": {
       "enabled": true,
       "mode": "shortcut",
@@ -238,16 +198,6 @@
         }
       ]
     },
-    "sumatrapdf": {
-      "enabled": true,
-      "mode": "seed",
-      "items": [
-        {
-          "from": "%USERPROFILE%\\Git\\dotfiles\\sumatra_pdf\\settings.txt",
-          "to": "%LOCALAPPDATA%\\SumatraPDF\\SumatraPDF-settings.txt"
-        }
-      ]
-    },
     "aimp": {
       "enabled": true,
       "mode": "junction",
@@ -258,16 +208,6 @@
         }
       ]
     },
-    "bt": {
-      "enabled": true,
-      "mode": "junction",
-      "items": [
-        {
-          "from": "%USERPROFILE%\\Backups\\AppData\\Browser Tamer",
-          "to": "%APPDATA%\\Browser Tamer"
-        }
-      ]
-    },
     "foobar2k": {
       "enabled": true,
       "mode": "junction",
@@ -275,16 +215,6 @@
         {
           "from": "%USERPROFILE%\\Backups\\AppData\\Foobar2000",
           "to": "%USERPROFILE%\\scoop\\persist\\foobar2000\\profile"
-        }
-      ]
-    },
-    "stremiokai": {
-      "enabled": true,
-      "mode": "junction",
-      "items": [
-        {
-          "from": "%USERPROFILE%\\Backups\\AppData\\StremioKai",
-          "to": "%USERPROFILE%\\scoop\\persist\\stremio-kai\\stremio.exe.WebView2\\EBWebView"
         }
       ]
     },
@@ -322,7 +252,7 @@
       ]
     },
     "torbrowser": {
-      "enabled": true,
+      "enabled": false,
       "mode": "junction",
       "items": [
         {
@@ -368,33 +298,6 @@
         }
       ]
     },
-    "mumuplayer": {
-      "enabled": false,
-      "mode": "shortcut",
-      "items": [
-        {
-          "from": "%ProgramFiles%\\Netease\\MuMuPlayer\\nx_main\\MuMuNxMain.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Android 12.lnk",
-          "workingDirectory": "%ProgramFiles%\\Netease\\MuMuPlayer\\nx_main",
-          "arguments": "-v 0",
-          "iconLocation": "C:\\Program Files\\Netease\\MuMuPlayer\\nx_device\\12.0\\shell\\MuMuNxDevice.ico"
-        },
-        {
-          "from": "%ProgramFiles%\\Netease\\MuMuPlayer\\nx_main\\MuMuNxMain.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Android Apps\\Google Photos (Android 12).lnk",
-          "workingDirectory": "%ProgramFiles%\\Netease\\MuMuPlayer\\nx_main",
-          "arguments": "-p app.morphe.android.apps.photos -v 0",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\google-photos.ico"
-        },
-        {
-          "from": "%ProgramFiles%\\Netease\\MuMuPlayer\\nx_main\\MuMuNxMain.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Android Apps\\HDO Box (Android 12).lnk",
-          "workingDirectory": "%ProgramFiles%\\Netease\\MuMuPlayer\\nx_main",
-          "arguments": "-p com.tv.hdobox -v 0",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\hdo-box.ico"
-        }
-      ]
-    },
     "filepilot": {
       "enabled": false,
       "items": [
@@ -432,25 +335,15 @@
         }
       ]
     },
-    "ytmusic": {
-      "enabled": true,
-      "mode": "junction",
-      "items": [
-        {
-          "from": "%USERPROFILE%\\Backups\\AppData\\YouTube Music",
-          "to": "%APPDATA%\\YouTube Music"
-        }
-      ]
-    },
     "brave": {
       "enabled": true,
       "mode": "shortcut",
       "items": [
         {
-          "from": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Brave.lnk",
-          "arguments": "--profile-directory=\"Default\"",
-          "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application"
+          "from": "%USERPROFILE%\\scoop\\apps\\brave\\current\\brave.exe",
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Brave (Personal).lnk",
+          "arguments": "--user-data-dir=\"%USERPROFILE%\\scoop\\apps\\brave\\current\\User Data\" --profile-directory=\"Default\"",
+          "workingDirectory": "%USERPROFILE%\\scoop\\apps\\brave\\current"
         }
       ]
     },
@@ -485,7 +378,7 @@
       ]
     },
     "qbittorrent": {
-      "enabled": true,
+      "enabled": false,
       "mode": "junction",
       "items": [
         {
@@ -499,7 +392,7 @@
       ]
     },
     "rdp": {
-      "enabled": true,
+      "enabled": false,
       "mode": "shortcut",
       "items": [
         {
@@ -544,24 +437,6 @@
         }
       ]
     },
-    "antigravity-ide": {
-      "enabled": false,
-      "mode": "junction",
-      "items": [
-        {
-          "from": "%USERPROFILE%\\Backups\\AppData\\Antigravity IDE",
-          "to": "%USERPROFILE%\\scoop\\persist\\antigravity-ide\\data"
-        },
-        {
-          "from": "%USERPROFILE%\\Backups\\AppData\\Antigravity IDE\\user-data",
-          "to": "%APPDATA%\\Antigravity IDE\\User"
-        },
-        {
-          "from": "%USERPROFILE%\\Backups\\AppData\\Antigravity IDE\\extensions",
-          "to": "%USERPROFILE%\\.antigravity-ide\\extensions"
-        }
-      ]
-    },
     "ungoogled-chromium": {
       "enabled": false,
       "mode": "shortcut",
@@ -585,22 +460,15 @@
         {
           "from": "%USERPROFILE%\\Backups\\AppData\\Harbor\\Roaming",
           "to": "%APPDATA%\\app.harbor"
-        },
-        {
-          "mode": "seed",
-          "from": "%USERPROFILE%\\Backups\\AppData\\Harbor\\Harbor (PowerToys).lnk",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Harbor (PowerToys).lnk"
         }
       ]
     },
-    "mrrss": {
+    "fastfetch": {
       "enabled": true,
-      "mode": "shortcut",
       "items": [
         {
-          "from": "%USERPROFILE%\\scoop\\apps\\mrrss\\1.3.41\\MrRSS.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\MrRSS (Custom).lnk",
-          "workingDirectory": "%USERPROFILE%\\scoop\\apps\\mrrss\\1.3.41"
+          "from": "%USERPROFILE%\\Git\\dotfiles\\fastfetch\\config.jsonc",
+          "to": "%USERPROFILE%\\.config\\fastfetch\\config.jsonc"
         }
       ]
     }

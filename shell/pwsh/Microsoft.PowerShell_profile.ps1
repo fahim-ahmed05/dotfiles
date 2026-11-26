@@ -205,11 +205,11 @@ function rt {
     if ($env:WT_SESSION) {
         wt --profile $env:WT_PROFILE_ID -d "$currentPath"
         exit
-    } 
+    }
     elseif ($env:ALACRITTY_LOG) {
         Start-Process alacritty -ArgumentList "--working-directory `"$currentPath`""
         exit
-    } 
+    }
     else {
         Write-Warning "Terminal not recognized. This function currently supports Windows Terminal and Alacritty."
     }
@@ -224,7 +224,7 @@ function dotmngr {
 
 function whereis ($command) {
     Get-Command $command -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Path -ErrorAction SilentlyContinue
-    
+
 }
 
 Set-Alias audiobook-dl "$env:UserProfile\Git\dotfiles\shell\pwsh\scripts\Download-Audiobook.ps1"
@@ -278,6 +278,8 @@ function Update-AllPackages {
     gum style --border normal --border-foreground 42 --margin "1 0" --padding "0 3" --bold "All packages and repositories updated successfully!"
 }
 
+function speed-test {cloudflare-speed-cli --auto-save false}
+
 # Zoxide Initialization (cached to avoid spawning zoxide on every launch)
 if ($global:isInteractiveTerminal) {
     $zoxideBin = (Get-Command zoxide -ErrorAction SilentlyContinue).Source
@@ -287,5 +289,3 @@ if ($global:isInteractiveTerminal) {
     }
     if (Test-Path $zoxideCache) { . $zoxideCache }
 }
-
-
