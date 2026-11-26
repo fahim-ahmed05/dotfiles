@@ -54,9 +54,12 @@
       "enabled": true,
       "items": [
         {
-          "admin": true,
           "from": "%USERPROFILE%\\Git\\dotfiles\\browser\\firefox\\policies.json",
           "to": "%USERPROFILE%\\scoop\\persist\\firefox\\distribution\\policies.json"
+        },
+        {
+          "from": "%USERPROFILE%\\Git\\dotfiles\\browser\\firefox\\user.js",
+          "to": "%APPDATA%\\Mozilla\\Firefox\\Profiles\\Personal\\user.js"
         },
         {
           "mode": "junction",
