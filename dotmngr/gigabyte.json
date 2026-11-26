@@ -252,7 +252,7 @@
       ]
     },
     "torbrowser": {
-      "enabled": false,
+      "enabled": true,
       "mode": "junction",
       "items": [
         {
