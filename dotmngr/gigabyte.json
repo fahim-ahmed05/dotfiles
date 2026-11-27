@@ -223,6 +223,7 @@
     },
     "syncthing": {
       "enabled": true,
+      "mode": "shortcut",
       "items": [
         {
           "mode": "junction",
@@ -230,15 +231,13 @@
           "to": "%USERPROFILE%\\scoop\\persist\\syncthing\\config"
         },
         {
-          "mode": "shortcut",
           "from": "%USERPROFILE%\\scoop\\apps\\syncthing\\current\\syncthing.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Syncthing.lnk",
-          "arguments": "--home \"%USERPROFILE%\\scoop\\apps\\syncthing\\current\\config\" --no-upgrade"
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\Syncthing.lnk",
+          "arguments": "--home \"%USERPROFILE%\\scoop\\apps\\syncthing\\current\\config\" --no-upgrade --no-console --no-browser"
         },
         {
-          "mode": "shortcut",
           "from": "%USERPROFILE%\\scoop\\shims\\alacritty.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Syncthing (CLI).lnk",
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Syncthing.lnk",
           "arguments": "-e pwsh -noprofile -command \"syncthing --home \\\"%USERPROFILE%\\scoop\\apps\\syncthing\\current\\config\\\" --no-upgrade\"",
           "iconLocation": "%USERPROFILE%\\Backups\\Icons\\syncthing-dark.ico"
         }
