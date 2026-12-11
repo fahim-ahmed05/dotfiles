@@ -1,5 +1,7 @@
 {
-    "repos": [],
+    "repos": [
+        "%USERPROFILE%\\Backups\\dotfiles"
+    ],
     "folders": [
         "%USERPROFILE%\\Git",
         "%USERPROFILE%\\Backups\\scripts",
