@@ -216,10 +216,10 @@ function rt {
 }
 
 # xi.pe pastebin client (create/view/download/info/delete)
-Set-Alias xipe "$env:UserProfile\Git\dotfiles\shell\pwsh\scripts\Invoke-XiPaste.ps1"
+Set-Alias xipe "$env:UserProfile\Backups\dotfiles\shell\pwsh\scripts\Invoke-XiPaste.ps1"
 
 function dotmngr {
-    & "$env:UserProfile\Git\dotmngr\dotmngr.ps1" -ConfigPath "$env:UserProfile\Git\dotfiles\dotmngr\$computer.json" @args
+    & "$env:UserProfile\Backups\scripts\dotmngr\dotmngr.ps1" -ConfigPath "$env:UserProfile\Backups\dotfiles\dotmngr\$computer.json" @args
 }
 
 function whereis ($command) {
@@ -227,7 +227,7 @@ function whereis ($command) {
 
 }
 
-Set-Alias audiobook-dl "$env:UserProfile\Git\dotfiles\shell\pwsh\scripts\Download-Audiobook.ps1"
+Set-Alias audiobook-dl "$env:UserProfile\Backups\dotfiles\shell\pwsh\scripts\Download-Audiobook.ps1"
 
 function Manage-GitHubAction {
     [CmdletBinding()]
@@ -245,11 +245,11 @@ function Manage-GitHubAction {
         [switch]$FailedOnly,
         [switch]$Force
     )
-    & "$env:UserProfile\Git\dotfiles\shell\pwsh\scripts\Manage-GitHubAction.ps1" @PSBoundParameters @args
+    & "$env:UserProfile\Backups\dotfiles\shell\pwsh\scripts\Manage-GitHubAction.ps1" @PSBoundParameters @args
 }
 
 # pkgmngr - unified Scoop + Winget package manager
-. 'C:\Users\Fahim\Git\pkgmngr\pkg.ps1'
+. 'C:\Users\Fahim\Backups\scripts\pkgmngr\pkg.ps1'
 
 function Update-AllPackages {
     pkg update; pkg upgrade
@@ -260,8 +260,8 @@ function Update-AllPackages {
     gum style --border normal --border-foreground 212 --margin "1 0" --padding "0 2" --bold "Updating Git Repositories"
 
     $comp = if ($global:computer) { $global:computer } else { $env:COMPUTERNAME.ToLowerInvariant() }
-    $gitScriptPath = "$env:UserProfile\Git\dotfiles\shell\pwsh\scripts\Pull-GitRepos.ps1"
-    $gitConfigPath = "$env:UserProfile\Git\dotfiles\shell\pwsh\configs\git_repos_$comp.json"
+    $gitScriptPath = "$env:UserProfile\Backups\dotfiles\shell\pwsh\scripts\Pull-GitRepos.ps1"
+    $gitConfigPath = "$env:UserProfile\Backups\dotfiles\shell\pwsh\configs\git_repos_$comp.json"
 
     if ((Test-Path $gitScriptPath) -and (Test-Path $gitConfigPath)) {
         & $gitScriptPath -ConfigPath $gitConfigPath

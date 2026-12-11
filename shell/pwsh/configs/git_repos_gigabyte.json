@@ -1,6 +1,8 @@
 {
     "repos": [],
     "folders": [
-        "%USERPROFILE%\\Git"
+        "%USERPROFILE%\\Git",
+        "%USERPROFILE%\\Backups\\scripts",
+        "%USERPROFILE%\\Backups\\scripts\\mpv"
     ]
 }
