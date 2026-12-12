@@ -152,7 +152,7 @@
           "from": "C:\\Program Files\\Alacritty\\alacritty.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\CineIndex.lnk",
           "arguments": "-e pwsh -noprofile -command cineindex",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\cineindex.ico"
+          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\cineindex.ico"
         }
       ]
     },
@@ -164,28 +164,28 @@
           "from": "%SYSTEMROOT%\\System32\\shutdown.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Reboot.lnk",
           "arguments": "/r /t 0",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\power.ico",
+          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\power.ico",
           "windowStyle": "minimized"
         },
         {
           "from": "%SYSTEMROOT%\\System32\\shutdown.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Shutdown.lnk",
           "arguments": "/s /f /t 0",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\power.ico",
+          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\power.ico",
           "windowStyle": "minimized"
         },
         {
           "from": "%SYSTEMROOT%\\System32\\shutdown.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Reboot to BIOS.lnk",
           "arguments": "/r /fw /t 0",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\power.ico",
+          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\power.ico",
           "windowStyle": "minimized",
           "runAsAdmin": true
         },
         {
           "from": "%SYSTEMROOT%\\System32\\SlideToShutDown.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Slide to Shutdown.lnk",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\power.ico"
+          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\power.ico"
         }
       ]
     },
@@ -197,7 +197,7 @@
           "from": "C:\\Program Files\\Alacritty\\alacritty.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Windows Utility.lnk",
           "arguments": "-e pwsh -noprofile -command \"irm https://christitus.com/win | iex\"",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\ctt-winutils.ico",
+          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\ctt-winutils.ico",
           "runAsAdmin": true
         }
       ]
@@ -240,7 +240,7 @@
           "from": "C:\\Program Files\\Alacritty\\alacritty.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Syncthing.lnk",
           "arguments": "-e pwsh -noprofile -command \"syncthing --home \\\"%USERPROFILE%\\scoop\\apps\\syncthing\\current\\config\\\" --no-upgrade\"",
-          "iconLocation": "%USERPROFILE%\\Backups\\Icons\\syncthing-dark.ico"
+          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\syncthing-dark.ico"
         }
       ]
     },
