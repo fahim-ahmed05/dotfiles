@@ -9,6 +9,11 @@ $OutputEncoding = $global:utf8NoBom
 $env:PYTHONIOENCODING = "utf-8"
 $env:PYTHONUTF8 = "1"
 
+# Activate mise
+if (Get-Command mise -ErrorAction SilentlyContinue) {
+    (& mise activate pwsh --quiet) | Out-String | Invoke-Expression
+}
+
 # Modules
 Import-Module -Name FileOps -ErrorAction SilentlyContinue
 Import-Module -Name PowerOps -ErrorAction SilentlyContinue
@@ -207,7 +212,9 @@ function rt {
         exit
     }
     elseif ($env:ALACRITTY_LOG) {
-        Start-Process alacritty -ArgumentList "--working-directory `"$currentPath`""
+        Start-Process cmd.exe `
+            -ArgumentList '/c', 'start', '""', '/b', 'alacritty.exe', '--working-directory', "`"$currentPath`"" `
+            -WindowStyle Hidden
         exit
     }
     else {
@@ -278,7 +285,7 @@ function Update-AllPackages {
     gum style --border normal --border-foreground 42 --margin "1 0" --padding "0 3" --bold "All packages and repositories updated successfully!"
 }
 
-function speed-test {cloudflare-speed-cli --auto-save false}
+function speed-test { cloudflare-speed-cli --auto-save false }
 
 # Zoxide Initialization (cached to avoid spawning zoxide on every launch)
 if ($global:isInteractiveTerminal) {

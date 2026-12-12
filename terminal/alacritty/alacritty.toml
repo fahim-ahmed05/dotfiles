@@ -1,5 +1,6 @@
 [general]
-import = [ "~/Git/dotfiles/terminal/alacritty/theme/one_dark.toml" ]
+import = ["~/Backups/dotfiles/terminal/alacritty/theme/one_dark.toml"]
+working_directory = "C:\\Users\\Fahim"
 
 [font]
 normal = { family = "JetBrainsMonoNL Nerd Font", style = "Regular" }
@@ -9,7 +10,7 @@ size = 12
 style = { shape = "beam", blinking = "on" }
 
 [terminal]
-shell = { program = "pwsh", args = [ "--nologo" ] }
+shell = { program = "pwsh", args = ["--nologo"] }
 
 [window]
 dimensions = { columns = 120, lines = 30 }
