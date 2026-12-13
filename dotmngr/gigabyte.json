@@ -453,15 +453,15 @@
       ]
     },
     "harbor": {
-      "enabled": false,
+      "enabled": true,
       "mode": "junction",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\AppData\\Harbor\\Local",
+          "from": "%USERPROFILE%\\Backups\\appdata\\harbor\\local",
           "to": "%LOCALAPPDATA%\\app.harbor"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\AppData\\Harbor\\Roaming",
+          "from": "%USERPROFILE%\\Backups\\appdata\\harbor\\roaming",
           "to": "%APPDATA%\\app.harbor"
         }
       ]
