@@ -474,6 +474,16 @@
           "to": "%USERPROFILE%\\.config\\fastfetch\\config.jsonc"
         }
       ]
+    },
+    "sumatrapdf": {
+      "enabled": true,
+      "mode": "seed",
+      "items": [
+        {
+          "from": "%USERPROFILE%\\Backups\\dotfiles\\sumatra_pdf\\settings.txt",
+          "to": "%LOCALAPPDATA%\\SumatraPDF\\SumatraPDF-settings.txt"
+        }
+      ]
     }
   }
 }
