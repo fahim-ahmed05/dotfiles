@@ -2,7 +2,7 @@ function Clear-WindowsCache {
     [CmdletBinding()]
     param(
         [Alias('y')][switch]$Force,
-        [string]$ConfigPath = "$env:UserProfile\Backups\dotfiles\shell\pwsh\configs\clear_windows_cache.json"
+        [string]$ConfigPath = "$env:UserProfile\Backups\DotFiles\shell\pwsh\configs\clear_windows_cache.json"
     )
 
     if (-not (Test-Path $ConfigPath)) {
@@ -61,17 +61,17 @@ function Clear-WindowsCache {
 
 function Clear-Folder {
     $comp = if ($global:computer) { $global:computer } else { $env:COMPUTERNAME.ToLowerInvariant() }
-    $defaultConfig = "$env:UserProfile\Backups\dotfiles\shell\pwsh\configs\clear_folders_$comp.json"
+    $defaultConfig = "$env:UserProfile\Backups\DotFiles\shell\pwsh\configs\clear_folders_$comp.json"
     if ($args -notcontains '-ConfigPath') {
-        & "$env:UserProfile\Backups\dotfiles\shell\pwsh\scripts\Clear-Folder.ps1" -ConfigPath $defaultConfig @args
+        & "$env:UserProfile\Backups\DotFiles\shell\pwsh\scripts\Clear-Folder.ps1" -ConfigPath $defaultConfig @args
     }
     else {
-        & "$env:UserProfile\Backups\dotfiles\shell\pwsh\scripts\Clear-Folder.ps1" @args
+        & "$env:UserProfile\Backups\DotFiles\shell\pwsh\scripts\Clear-Folder.ps1" @args
     }
 }
 
 function Add-RemoveRegFiles {
-    & "$env:UserProfile\Backups\dotfiles\shell\pwsh\scripts\Add-RemoveRegFiles.ps1" @args
+    & "$env:UserProfile\Backups\DotFiles\shell\pwsh\scripts\Add-RemoveRegFiles.ps1" @args
 }
 
 function Remove-DesktopIcons { Clear-Folder "$env:UserProfile\Desktop\*.lnk" "$env:PUBLIC\Desktop\*.lnk" -Force }

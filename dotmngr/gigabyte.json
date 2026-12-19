@@ -8,12 +8,12 @@
       "enabled": true,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\ssh\\config",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\ssh\\config",
           "to": "%USERPROFILE%\\.ssh\\config"
         },
         {
           "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\secrets\\ssh",
+          "from": "%USERPROFILE%\\Backups\\Secrets\\SSH",
           "to": "%USERPROFILE%\\.ssh"
         }
       ]
@@ -22,7 +22,7 @@
       "enabled": true,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\git\\config",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\git\\config",
           "to": "%USERPROFILE%\\.gitconfig"
         }
       ]
@@ -31,21 +31,21 @@
       "enabled": true,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\shell\\pwsh\\Microsoft.PowerShell_profile.ps1",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\shell\\pwsh\\Microsoft.PowerShell_profile.ps1",
           "to": "%USERPROFILE%\\Documents\\PowerShell\\Microsoft.PowerShell_profile.ps1"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\shell\\pwsh\\Microsoft.PowerShell_profile.ps1",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\shell\\pwsh\\Microsoft.PowerShell_profile.ps1",
           "to": "%USERPROFILE%\\Documents\\PowerShell\\Microsoft.VSCode_profile.ps1"
         },
         {
           "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\shell\\pwsh\\modules\\FileOps",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\shell\\pwsh\\modules\\FileOps",
           "to": "%USERPROFILE%\\Documents\\PowerShell\\Modules\\FileOps"
         },
         {
           "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\shell\\pwsh\\modules\\PowerOps",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\shell\\pwsh\\modules\\PowerOps",
           "to": "%USERPROFILE%\\Documents\\PowerShell\\Modules\\PowerOps"
         }
       ]
@@ -55,21 +55,21 @@
       "items": [
         {
           "admin": true,
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\browser\\firefox\\policies.json",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\browser\\firefox\\policies.json",
           "to": "C:\\Program Files\\Mozilla Firefox\\distribution\\policies.json"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\browser\\firefox\\user.js",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\browser\\firefox\\user.js",
           "to": "%APPDATA%\\Mozilla\\Firefox\\Profiles\\cxd6xwrr.Personal\\user.js"
         },
         {
           "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\appdata\\firefox\\roaming",
+          "from": "%USERPROFILE%\\Backups\\AppData\\Firefox\\Roaming",
           "to": "%APPDATA%\\Mozilla\\Firefox"
         },
         {
           "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\appdata\\firefox\\local",
+          "from": "%USERPROFILE%\\Backups\\AppData\\Firefox\\Local",
           "to": "%LOCALAPPDATA%\\Mozilla\\Firefox"
         }
       ]
@@ -79,11 +79,11 @@
       "mode": "junction",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\appdata\\flow-launcher\\Plugins",
+          "from": "%USERPROFILE%\\Backups\\AppData\\FlowLauncher\\Plugins",
           "to": "%APPDATA%\\FlowLauncher\\Plugins"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\appdata\\flow-launcher\\Settings",
+          "from": "%USERPROFILE%\\Backups\\AppData\\FlowLauncher\\Settings",
           "to": "%APPDATA%\\FlowLauncher\\Settings"
         }
       ]
@@ -93,7 +93,7 @@
       "mode": "junction",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\appdata\\quicklook",
+          "from": "%USERPROFILE%\\Backups\\AppData\\QuickLook",
           "to": "%USERPROFILE%\\scoop\\persist\\quicklook\\UserData"
         }
       ]
@@ -102,39 +102,39 @@
       "enabled": true,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\scripts\\mpv\\ModernZ\\modernz.lua",
+          "from": "%USERPROFILE%\\Backups\\Scripts\\mpv\\ModernZ\\modernz.lua",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\scripts\\modernz.lua"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\scripts\\mpv\\ModernZ\\modernz-icons.ttf",
+          "from": "%USERPROFILE%\\Backups\\Scripts\\mpv\\ModernZ\\modernz-icons.ttf",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\fonts\\modernz-icons.ttf"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\scripts\\mpv\\thumbfast\\thumbfast.lua",
+          "from": "%USERPROFILE%\\Backups\\Scripts\\mpv\\thumbfast\\thumbfast.lua",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\scripts\\thumbfast.lua"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\scripts\\mpv\\mpv-autosub\\autosub.lua",
+          "from": "%USERPROFILE%\\Backups\\Scripts\\mpv\\mpv-autosub\\autosub.lua",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\scripts\\autosub.lua"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\media_player\\mpv\\input.conf",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\media_player\\mpv\\input.conf",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\input.conf"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\media_player\\mpv\\mpv.conf",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\media_player\\mpv\\mpv.conf",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\mpv.conf"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\media_player\\mpv\\script-opts\\autosub.conf",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\media_player\\mpv\\script-opts\\autosub.conf",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\script-opts\\autosub.conf"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\media_player\\mpv\\script-opts\\thumbfast.conf",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\media_player\\mpv\\script-opts\\thumbfast.conf",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\script-opts\\thumbfast.conf"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\media_player\\mpv\\script-opts\\modernz.conf",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\media_player\\mpv\\script-opts\\modernz.conf",
           "to": "%USERPROFILE%\\scoop\\persist\\mpv-git\\portable_config\\script-opts\\modernz.conf"
         }
       ]
@@ -144,7 +144,7 @@
       "items": [
         {
           "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\appdata\\cineindex",
+          "from": "%USERPROFILE%\\Backups\\AppData\\CineIndex",
           "to": "%LOCALAPPDATA%\\CineIndex\\CineIndex"
         },
         {
@@ -152,7 +152,7 @@
           "from": "C:\\Program Files\\Alacritty\\alacritty.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\CineIndex.lnk",
           "arguments": "-e pwsh -noprofile -command cineindex",
-          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\cineindex.ico"
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\cineindex.ico"
         }
       ]
     },
@@ -164,28 +164,28 @@
           "from": "%SYSTEMROOT%\\System32\\shutdown.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Reboot.lnk",
           "arguments": "/r /t 0",
-          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\power.ico",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\power.ico",
           "windowStyle": "minimized"
         },
         {
           "from": "%SYSTEMROOT%\\System32\\shutdown.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Shutdown.lnk",
           "arguments": "/s /f /t 0",
-          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\power.ico",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\power.ico",
           "windowStyle": "minimized"
         },
         {
           "from": "%SYSTEMROOT%\\System32\\shutdown.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Reboot to BIOS.lnk",
           "arguments": "/r /fw /t 0",
-          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\power.ico",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\power.ico",
           "windowStyle": "minimized",
           "runAsAdmin": true
         },
         {
           "from": "%SYSTEMROOT%\\System32\\SlideToShutDown.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Slide to Shutdown.lnk",
-          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\power.ico"
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\power.ico"
         }
       ]
     },
@@ -197,7 +197,7 @@
           "from": "C:\\Program Files\\Alacritty\\alacritty.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Windows Utility.lnk",
           "arguments": "-e pwsh -noprofile -command \"irm https://christitus.com/win | iex\"",
-          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\ctt-winutils.ico",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\ctt-winutils.ico",
           "runAsAdmin": true
         }
       ]
@@ -207,7 +207,7 @@
       "mode": "junction",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\appdata\\aimp",
+          "from": "%USERPROFILE%\\Backups\\AppData\\AIMP",
           "to": "%USERPROFILE%\\scoop\\persist\\aimp\\Profile"
         }
       ]
@@ -217,7 +217,7 @@
       "mode": "junction",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\appdata\\foobar2k",
+          "from": "%USERPROFILE%\\Backups\\AppData\\Foobar2000",
           "to": "%APPDATA%\\foobar2000-v2"
         }
       ]
@@ -228,7 +228,7 @@
       "items": [
         {
           "mode": "junction",
-          "from": "%USERPROFILE%\\Backups\\appdata\\syncthing",
+          "from": "%USERPROFILE%\\Backups\\AppData\\Syncthing",
           "to": "%USERPROFILE%\\scoop\\persist\\syncthing\\config"
         },
         {
@@ -240,26 +240,26 @@
           "from": "C:\\Program Files\\Alacritty\\alacritty.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Syncthing.lnk",
           "arguments": "-e pwsh -noprofile -command \"syncthing --home \\\"%USERPROFILE%\\scoop\\apps\\syncthing\\current\\config\\\" --no-upgrade\"",
-          "iconLocation": "%USERPROFILE%\\Backups\\themes\\icons\\syncthing-dark.ico"
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\syncthing-dark.ico"
         }
       ]
     },
     "telegram": {
-      "enabled": false,
+      "enabled": true,
       "mode": "junction",
       "items": [
         {
           "from": "%USERPROFILE%\\Backups\\AppData\\Telegram",
-          "to": "%USERPROFILE%\\scoop\\persist\\telegram\\tdata"
+          "to": "%APPDATA%\\Telegram Desktop\\tdata"
         }
       ]
     },
     "torbrowser": {
-      "enabled": false,
+      "enabled": true,
       "mode": "junction",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\AppData\\Tor Browser",
+          "from": "%USERPROFILE%\\Backups\\AppData\\TorBrowser",
           "to": "%USERPROFILE%\\scoop\\persist\\tor-browser\\TorBrowser\\Data\\Browser\\profile.default"
         }
       ]
@@ -268,7 +268,7 @@
       "enabled": true,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\yt-dlp\\config",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\yt-dlp\\config",
           "to": "%APPDATA%\\yt-dlp\\config"
         }
       ]
@@ -277,7 +277,7 @@
       "enabled": true,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\pkg_mngr\\winget\\settings.json",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\pkg_mngr\\winget\\settings.json",
           "to": "%LOCALAPPDATA%\\Packages\\Microsoft.DesktopAppInstaller_8wekyb3d8bbwe\\LocalState\\settings.json"
         }
       ]
@@ -287,7 +287,7 @@
       "mode": "symlink",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\terminal\\wt\\settings.json",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\terminal\\wt\\settings.json",
           "to": "%LOCALAPPDATA%\\Packages\\Microsoft.WindowsTerminal_8wekyb3d8bbwe\\LocalState\\settings.json"
         }
       ]
@@ -296,7 +296,7 @@
       "enabled": true,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\terminal\\alacritty\\alacritty.toml",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\terminal\\alacritty\\alacritty.toml",
           "to": "%APPDATA%\\alacritty\\alacritty.toml"
         }
       ]
@@ -305,7 +305,7 @@
       "enabled": false,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\fpilot\\FPilot-Config.json",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\fpilot\\FPilot-Config.json",
           "to": "%APPDATA%\\Voidstar\\FilePilot\\FPilot-Config.json"
         }
       ]
@@ -333,7 +333,7 @@
       "mode": "junction",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\appdata\\twinkle-tray",
+          "from": "%USERPROFILE%\\Backups\\AppData\\TwinkleTray",
           "to": "%APPDATA%\\twinkle-tray"
         }
       ]
@@ -404,24 +404,12 @@
         }
       ]
     },
-    "windhawk": {
-      "enabled": false,
-      "items": [
-        {
-          "mode": "shortcut",
-          "from": "%USERPROFILE%\\scoop\\apps\\windhawk\\current\\windhawk.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\windhawk.lnk",
-          "workingDirectory": "%USERPROFILE%\\scoop\\apps\\windhawk\\current",
-          "arguments": "-tray-only"
-        }
-      ]
-    },
     "emclient": {
       "enabled": false,
       "items": [
         {
           "mode": "shortcut",
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\em_client\\start_emclient_minimized.vbs",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\em_client\\start_emclient_minimized.vbs",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\emclient.lnk"
         }
       ]
@@ -430,12 +418,12 @@
       "enabled": false,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\windows_sandbox\\SandboxStartup.ps1",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\windows_sandbox\\SandboxStartup.ps1",
           "to": "%USERPROFILE%\\WinsbSharedFolder\\SandboxFiles\\SandboxStartup.ps1"
         },
         {
           "mode": "shortcut",
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\windows_sandbox\\Sandbox.wsb",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\windows_sandbox\\Sandbox.wsb",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Windows Sandbox (Custom).lnk"
         }
       ]
@@ -457,11 +445,11 @@
       "mode": "junction",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\appdata\\harbor\\local",
+          "from": "%USERPROFILE%\\Backups\\AppData\\Harbor\\Local",
           "to": "%LOCALAPPDATA%\\app.harbor"
         },
         {
-          "from": "%USERPROFILE%\\Backups\\appdata\\harbor\\roaming",
+          "from": "%USERPROFILE%\\Backups\\AppData\\Harbor\\Roaming",
           "to": "%APPDATA%\\app.harbor"
         }
       ]
@@ -470,7 +458,7 @@
       "enabled": true,
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\fastfetch\\config.jsonc",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\fastfetch\\config.jsonc",
           "to": "%USERPROFILE%\\.config\\fastfetch\\config.jsonc"
         }
       ]
@@ -480,7 +468,7 @@
       "mode": "seed",
       "items": [
         {
-          "from": "%USERPROFILE%\\Backups\\dotfiles\\sumatra_pdf\\settings.txt",
+          "from": "%USERPROFILE%\\Backups\\DotFiles\\sumatra_pdf\\settings.txt",
           "to": "%LOCALAPPDATA%\\SumatraPDF\\SumatraPDF-settings.txt"
         }
       ]

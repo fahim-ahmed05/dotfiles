@@ -1,10 +1,10 @@
 {
     "repos": [
-        "%USERPROFILE%\\Backups\\dotfiles"
+        "%USERPROFILE%\\Backups\\DotFiles"
     ],
     "folders": [
         "%USERPROFILE%\\Git",
-        "%USERPROFILE%\\Backups\\scripts",
-        "%USERPROFILE%\\Backups\\scripts\\mpv"
+        "%USERPROFILE%\\Backups\\Scripts",
+        "%USERPROFILE%\\Backups\\Scripts\\mpv"
     ]
 }
