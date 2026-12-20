@@ -405,7 +405,7 @@
       ]
     },
     "emclient": {
-      "enabled": false,
+      "enabled": true,
       "items": [
         {
           "mode": "shortcut",
