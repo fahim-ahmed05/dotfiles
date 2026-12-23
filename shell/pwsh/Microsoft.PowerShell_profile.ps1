@@ -1,6 +1,14 @@
 # Global variables
 $global:computer = $env:COMPUTERNAME.ToLowerInvariant()
 
+# Alacritty theme switch
+if ($env:ALACRITTY_LOG) {
+    $theme = if ((Get-ItemPropertyValue 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize' AppsUseLightTheme) -eq 1) { 'one_light.toml' } else { 'one_dark.toml' }
+
+    Remove-Item "$env:APPDATA\alacritty\theme.toml" -Force -ErrorAction SilentlyContinue
+    New-Item -ItemType HardLink "$env:APPDATA\alacritty\theme.toml" -Target "$HOME\Backups\DotFiles\terminal\alacritty\theme\$theme" | Out-Null
+}
+
 # Encoding / UTF-8 Unicode Support
 $global:utf8NoBom = [System.Text.UTF8Encoding]::new($false)
 [Console]::OutputEncoding = $global:utf8NoBom

@@ -1,5 +1,5 @@
 [general]
-import = ["~/Backups/DotFiles/terminal/alacritty/theme/one_dark.toml"]
+import = ["theme.toml"]
 working_directory = "C:\\Users\\Fahim"
 
 [font]
