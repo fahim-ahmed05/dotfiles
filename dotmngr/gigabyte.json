@@ -339,14 +339,14 @@
       ]
     },
     "brave": {
-      "enabled": false,
+      "enabled": true,
       "mode": "shortcut",
       "items": [
         {
-          "from": "%USERPROFILE%\\scoop\\apps\\brave\\current\\brave.exe",
+          "from": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
           "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Brave (Personal).lnk",
-          "arguments": "--user-data-dir=\"%USERPROFILE%\\scoop\\apps\\brave\\current\\User Data\" --profile-directory=\"Default\"",
-          "workingDirectory": "%USERPROFILE%\\scoop\\apps\\brave\\current"
+          "arguments": "--user-data-dir=\"%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\" --profile-directory=\"Default\" --source-shortcut-location=start-menu",
+          "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application"
         }
       ]
     },
