@@ -1,8 +1,20 @@
 # Global variables
 $global:computer = $env:COMPUTERNAME.ToLowerInvariant()
+$global:terminal = if ($env:ZED_TERM -or $env:TERM_PROGRAM -eq 'zed') {
+    'zed'
+}
+elseif ($env:WT_SESSION) {
+    'wt'
+}
+elseif ($env:ALACRITTY_LOG) {
+    'alacritty'
+}
+else {
+    'unknown'
+}
 
 # Alacritty theme switch
-if ($env:ALACRITTY_LOG) {
+if ($global:terminal -eq 'alacritty') {
     $theme = if ((Get-ItemPropertyValue 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize' AppsUseLightTheme) -eq 1) { 'one_light.toml' } else { 'one_dark.toml' }
 
     Remove-Item "$env:APPDATA\alacritty\theme.toml" -Force -ErrorAction SilentlyContinue
@@ -164,16 +176,21 @@ function la {
 }
 
 function su {
-    if ($env:ALACRITTY_LOG) {
-        Start-Process alacritty -Verb RunAs -ArgumentList @(
-            "--working-directory", (Get-Location).Path
-        )
-    }
-    else {
-        Start-Process wt -Verb RunAs -ArgumentList @(
-            "--profile", $env:WT_PROFILE_ID,
-            "-d", (Get-Location).Path
-        )
+    switch ($global:terminal) {
+        'alacritty' {
+            Start-Process alacritty -Verb RunAs -ArgumentList @(
+                "--working-directory", (Get-Location).Path
+            )
+        }
+        'wt' {
+            Start-Process wt -Verb RunAs -ArgumentList @(
+                "--profile", $env:WT_PROFILE_ID,
+                "-d", (Get-Location).Path
+            )
+        }
+        default {
+            Write-Warning "Terminal not recognized. This function currently supports Windows Terminal and Alacritty."
+        }
     }
 }
 function ip {
@@ -215,18 +232,20 @@ function ip {
 function rt {
     $currentPath = (Get-Location).Path
 
-    if ($env:WT_SESSION) {
-        wt --profile $env:WT_PROFILE_ID -d "$currentPath"
-        exit
-    }
-    elseif ($env:ALACRITTY_LOG) {
-        Start-Process cmd.exe `
-            -ArgumentList '/c', 'start', '""', '/b', 'alacritty.exe', '--working-directory', "`"$currentPath`"" `
-            -WindowStyle Hidden
-        exit
-    }
-    else {
-        Write-Warning "Terminal not recognized. This function currently supports Windows Terminal and Alacritty."
+    switch ($global:terminal) {
+        'wt' {
+            wt --profile $env:WT_PROFILE_ID -d "$currentPath"
+            exit
+        }
+        'alacritty' {
+            Start-Process cmd.exe `
+                -ArgumentList '/c', 'start', '""', '/b', 'alacritty.exe', '--working-directory', "`"$currentPath`"" `
+                -WindowStyle Hidden
+            exit
+        }
+        default {
+            Write-Warning "Terminal not recognized. This function currently supports Windows Terminal and Alacritty."
+        }
     }
 }
 
