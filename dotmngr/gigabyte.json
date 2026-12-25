@@ -338,13 +338,23 @@
         }
       ]
     },
+    "stremio-origin": {
+      "enabled": true,
+      "mode": "junction",
+      "items": [
+        {
+          "from": "%USERPROFILE%\\Backups\\AppData\\StremioOrigin",
+          "to": "%LOCALAPPDATA%\\io.github.betterstremio.origin"
+        }
+      ]
+    },
     "brave": {
       "enabled": true,
       "mode": "shortcut",
       "items": [
         {
           "from": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
-          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Brave (Personal).lnk",
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Shortcuts\\Brave (Personal).lnk",
           "arguments": "--user-data-dir=\"%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\" --profile-directory=\"Default\" --source-shortcut-location=start-menu",
           "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application"
         }
@@ -381,7 +391,7 @@
       ]
     },
     "qbittorrent": {
-      "enabled": false,
+      "enabled": true,
       "mode": "junction",
       "items": [
         {
@@ -391,6 +401,40 @@
         {
           "from": "%USERPROFILE%\\Backups\\AppData\\qBittorrent\\Local",
           "to": "%LOCALAPPDATA%\\qBittorrent"
+        }
+      ]
+    },
+    "webapps": {
+      "enabled": true,
+      "mode": "shortcut",
+      "items": [
+        {
+          "from": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Web Apps\\qBittorrent WebUI.lnk",
+          "arguments": "--user-data-dir=\"%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\" --profile-directory=\"Default\" --app=\"http://192.168.10.110:8080/\" --source-shortcut-location=start-menu",
+          "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\qBittorrent.ico"
+        },
+        {
+          "from": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Web Apps\\OmniRoute.lnk",
+          "arguments": "--user-data-dir=\"%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\" --profile-directory=\"Default\" --app=\"http://192.168.10.110:20128/\" --source-shortcut-location=start-menu",
+          "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\omniroute.ico"
+        },
+        {
+          "from": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Web Apps\\Syncthing Web (Gigabyte).lnk",
+          "arguments": "--user-data-dir=\"%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\" --profile-directory=\"Default\" --app=\"https://127.0.0.1:8384/\" --source-shortcut-location=start-menu",
+          "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\syncthing.ico"
+        },
+        {
+          "from": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Web Apps\\Syncthing Web (Acer).lnk",
+          "arguments": "--user-data-dir=\"%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\" --profile-directory=\"Default\" --app=\"https://192.168.10.110:8384/\" --source-shortcut-location=start-menu",
+          "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\syncthing.ico"
         }
       ]
     },
