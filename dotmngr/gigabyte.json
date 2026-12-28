@@ -435,6 +435,13 @@
           "arguments": "--user-data-dir=\"%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\" --profile-directory=\"Default\" --app=\"https://192.168.10.110:8384/\" --source-shortcut-location=start-menu",
           "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application",
           "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\syncthing.ico"
+        },
+        {
+          "from": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+          "to": "%APPDATA%\\Microsoft\\Windows\\Start Menu\\Programs\\Web Apps\\FreshRSS.lnk",
+          "arguments": "--user-data-dir=\"%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\" --profile-directory=\"Default\" --app=\"http://192.168.10.124/freshrss/\" --source-shortcut-location=start-menu",
+          "workingDirectory": "%LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\Application",
+          "iconLocation": "%USERPROFILE%\\Backups\\Themes\\Icons\\freshrss.ico"
         }
       ]
     },
