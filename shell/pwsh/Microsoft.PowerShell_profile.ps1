@@ -291,6 +291,9 @@ function Update-AllPackages {
     gum style --border normal --border-foreground 42 --margin "1 0" --padding "0 2" --bold "Upgrading UV Tools"
     uv tool upgrade --all
 
+    gum style --border normal --border-foreground 42 --margin "1 0" --padding "0 2" --bold "Upgrading Mise Tools"
+    mise upgrade
+
     gum style --border normal --border-foreground 212 --margin "1 0" --padding "0 2" --bold "Updating Git Repositories"
 
     $comp = if ($global:computer) { $global:computer } else { $env:COMPUTERNAME.ToLowerInvariant() }
