@@ -18,11 +18,11 @@
         },
         {
             "id": null,
-            "keys": "ctrl+shift+f"
+            "keys": "ctrl+v"
         },
         {
             "id": null,
-            "keys": "ctrl+v"
+            "keys": "ctrl+shift+f"
         },
         {
             "id": null,
@@ -103,6 +103,12 @@
                 "hidden": true,
                 "name": "Developer PowerShell for VS 18",
                 "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{a7abaf29-b558-59be-890d-0445c9ebb8d9}",
+                "hidden": false,
+                "name": "Ubuntu",
+                "source": "Microsoft.WSL"
             }
         ]
     },
